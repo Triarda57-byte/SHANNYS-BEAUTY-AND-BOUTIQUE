@@ -135,7 +135,7 @@ const PRODUCTS = [
     }
 ];
 
-const WHATSAPP_NUMBER = "25884375563";
+const WHATSAPP_NUMBER = "258843753563";
 let cart = [];
 
 // DOM
