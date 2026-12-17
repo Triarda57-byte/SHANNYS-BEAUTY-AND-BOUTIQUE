@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shannys Beauty and Boutique | Vestuário, Calçados, Cabelos e Beleza — Moçambique</title>
+    <meta name="description" content="Shannys Beauty and Boutique - Vestuário feminino e masculino, calçados, bolsas, cabelos e cosméticos. Enviamos para todo o Moçambique.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="#inicio" class="brand" aria-label="Shannys Beauty and Boutique - Página Inicial">
+                <div class="brand-logo-fallback">
+                    <span class="brand-name">SHANNYS</span>
+                    <span class="brand-sub">BEAUTY AND BOUTIQUE</span>
+                </div>
+            </a>
+
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Alternar entre modo claro e escuro" title="Alternar tema">
+                    <span class="theme-icon" aria-hidden="true">Escuro</span>
+                </button>
+
+                <button id="cart-open-btn" class="cart-btn" aria-label="Abrir carrinho de compras">
+                    <span class="cart-label">Carrinho</span>
+                    <span id="cart-count" class="cart-count" aria-live="polite">0</span>
+                </button>
+
+                <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-navigation">
+                    <span class="hamburger"></span>
+                    <span class="sr-only">Abrir menu</span>
+                </button>
+            </div>
+        </div>
+
+        <nav id="primary-navigation" class="primary-nav" aria-label="Navegação Principal">
+            <div class="container">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#politicas">Envios e Aluguer</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="inicio" class="hero">
+            <div class="container hero-content">
+                <span class="hero-tag">Matola e Manhiça | Enviamos para todo o Moçambique</span>
+                <h1>Beleza, Moda e Elegância num só espaço</h1>
+                <p>Vestuário feminino e masculino, calçados, bolsas, cabelos e cosméticos selecionados. Escolha as suas peças, adicione ao carrinho e envie o pedido organizado diretamente para o nosso WhatsApp.</p>
+                <div class="hero-actions">
+                    <a href="#catalogo" class="btn btn-primary">Explorar Catálogo</a>
+                    <a href="https://wa.me/25884375563?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20produtos%20da%20Shannys%20Beauty%20and%20Boutique." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Falar no WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vantagens -->
+        <section class="features">
+            <div class="container features-grid">
+                <article class="feature-item">
+                    <h3>Envio Nacional</h3>
+                    <p>Enviamos para todas as províncias de Moçambique com acompanhamento direto via WhatsApp.</p>
+                </article>
+                <article class="feature-item">
+                    <h3>Moda Completa</h3>
+                    <p>Vestuário feminino e masculino, calçados, bolsas, cabelos e produtos de beleza num só catálogo.</p>
+                </article>
+                <article class="feature-item">
+                    <h3>Aluguer de Vestidos</h3>
+                    <p>Vestidos elegantes disponíveis para aluguer em ocasiões especiais, com condições claras e transparentes.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Catálogo -->
+        <section id="catalogo" class="catalog-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Catálogo Exclusivo</h2>
+                    <p>Clique nas imagens para ampliar os detalhes, selecione o tamanho ou opção, adicione ao carrinho e finalize o pedido diretamente para o WhatsApp.</p>
+                </div>
+
+                <div class="catalog-controls" role="region" aria-label="Filtros do catálogo">
+                    <div class="filter-group" role="group" aria-label="Filtrar por categoria">
+                        <button class="filter-btn active" data-category="all">Todos</button>
+                        <button class="filter-btn" data-category="feminino">Roupa Feminina</button>
+                        <button class="filter-btn" data-category="masculino">Roupa Masculina</button>
+                        <button class="filter-btn" data-category="calcados">Calçados</button>
+                        <button class="filter-btn" data-category="bolsas">Bolsas</button>
+                        <button class="filter-btn" data-category="cabelos">Cabelos</button>
+                        <button class="filter-btn" data-category="beleza">Beleza e Cosmética</button>
+                    </div>
+                </div>
+
+                <div id="product-grid" class="product-grid" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <!-- Sobre -->
+        <section id="sobre" class="about-section">
+            <div class="container about-grid">
+                <div class="about-text">
+                    <h2>Sobre a Shannys Beauty and Boutique</h2>
+                    <p>A Shannys Beauty and Boutique é um espaço dedicado à beleza, moda e cuidado pessoal. Trabalhamos com vestuário feminino e masculino, calçados, bolsas, cabelos e cosméticos selecionados para proporcionar elegância e bem-estar a cada cliente.</p>
+                    <p>Com pontos de atendimento na Matola C700 (Rua da Padaria Boane) e na EN1, Vila da Manhiça, enviamos produtos para todo o Moçambique, garantindo uma experiência de compra prática, segura e transparente.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Políticas -->
+        <section id="politicas" class="policies-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Políticas de Envio e Aluguer</h2>
+                    <p>Informação clara para que compre com total segurança.</p>
+                </div>
+                <div class="policies-grid">
+                    <div class="policy-card">
+                        <h3>Envios para Todo o Moçambique</h3>
+                        <p>Realizamos entregas em todas as províncias de Moçambique através de transportadoras parceiras. Os custos e prazos de entrega variam conforme a localização e são confirmados via WhatsApp antes do envio.</p>
+                    </div>
+                    <div class="policy-card">
+                        <h3>Aluguer de Vestidos e Promoções</h3>
+                        <p>Os vestidos assinalados para aluguer estão sujeitos a disponibilidade de data e condições específicas. As promoções são válidas enquanto durarem os stocks. Cada peça é verificada antes da entrega.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Contacto e Localização</h2>
+                    <p>Estamos disponíveis para ajudar na sua escolha.</p>
+                </div>
+                <div class="contact-content">
+                    <p><strong>Loja 1:</strong> Matola C700, Rua da Padaria Boane</p>
+                    <p><strong>Loja 2:</strong> EN1, Vila da Manhiça</p>
+                    <p><strong>Contactos / WhatsApp:</strong> +258 84 375 563 / +258 86 431 0518</p>
+                    <p><strong>Facebook:</strong> Shannys Beauty and Boutique</p>
+                    <a href="https://wa.me/25884375563?text=Ol%C3%A1%2C%20gostaria%20de%20atendimento%20da%20Shannys%20Beauty%20and%20Boutique." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Iniciar Conversa no WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Shannys Beauty and Boutique. Todos os direitos reservados.</p>
+            <p>Matola C700 e Vila da Manhiça | Enviamos para todo o Moçambique</p>
+        </div>
+    </footer>
+
+    <!-- Painel Lateral do Carrinho -->
+    <div id="cart-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+        <div class="drawer-overlay" id="cart-overlay"></div>
+        <div class="drawer-content">
+            <div class="drawer-header">
+                <h2 id="cart-title">O Seu Carrinho</h2>
+                <button class="drawer-close" id="cart-close" aria-label="Fechar carrinho">&times;</button>
+            </div>
+
+            <div id="cart-items" class="cart-items"></div>
+
+            <div id="cart-empty" class="cart-empty">
+                <p>O seu carrinho está vazio.</p>
+                <button class="btn btn-primary" id="continue-shopping-empty">Ver Catálogo</button>
+            </div>
+
+            <div id="cart-footer" class="drawer-footer" hidden>
+                <div class="cart-total">
+                    <span>Total Estimado (sem envio)</span>
+                    <strong id="cart-total-value">0 MT</strong>
+                </div>
+                <p class="cart-policy-note">O envio é feito para todo o Moçambique. O valor do transporte é confirmado via WhatsApp conforme a província.</p>
+                <div class="cart-footer-actions">
+                    <button class="btn btn-outline" id="continue-shopping-btn">Continuar a Comprar</button>
+                    <button class="btn btn-primary" id="checkout-btn">Finalizar Pedido</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Finalização / Dados de Envio -->
+    <div id="checkout-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" hidden>
+        <div class="modal-overlay" id="checkout-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="checkout-close" aria-label="Fechar janela de finalização">&times;</button>
+            <h2 id="checkout-title">Dados de Envio e Confirmação</h2>
+
+            <div id="checkout-summary" class="order-summary"></div>
+
+            <form id="checkout-form" class="order-form">
+                <div class="form-group">
+                    <label for="client-name">Nome Completo *</label>
+                    <input type="text" id="client-name" name="name" required placeholder="O seu nome completo">
+                </div>
+                <div class="form-group">
+                    <label for="client-phone">Telefone / WhatsApp *</label>
+                    <input type="tel" id="client-phone" name="phone" required placeholder="Ex: +258 84 000 0000">
+                </div>
+                <div class="form-group">
+                    <label for="client-province">Província de Entrega *</label>
+                    <select id="client-province" name="province" required>
+                        <option value="">Selecionar província</option>
+                        <option value="Maputo Cidade">Maputo Cidade</option>
+                        <option value="Maputo Província">Maputo Província</option>
+                        <option value="Gaza">Gaza</option>
+                        <option value="Inhambane">Inhambane</option>
+                        <option value="Sofala">Sofala</option>
+                        <option value="Manica">Manica</option>
+                        <option value="Tete">Tete</option>
+                        <option value="Zambézia">Zambézia</option>
+                        <option value="Nampula">Nampula</option>
+                        <option value="Cabo Delgado">Cabo Delgado</option>
+                        <option value="Niassa">Niassa</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="client-address">Cidade / Bairro / Ponto de Referência *</label>
+                    <input type="text" id="client-address" name="address" required placeholder="Ex: Cidade de Nampula, Bairro Central, próximo ao mercado">
+                </div>
+                <div class="form-group">
+                    <label for="client-notes">Observações (Opcional)</label>
+                    <textarea id="client-notes" name="notes" rows="2" placeholder="Ex: cor preferida, data de evento para aluguer, etc."></textarea>
+                </div>
+
+                <div class="checkout-actions">
+                    <button type="button" class="btn btn-outline" id="back-to-cart-btn">Voltar ao Carrinho</button>
+                    <button type="submit" class="btn btn-primary">Enviar Pedido via WhatsApp</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de Zoom da Imagem (Lightbox) -->
+    <div id="image-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+        <div class="lightbox-overlay" id="lightbox-overlay"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close" aria-label="Fechar visualização ampliada">&times;</button>
+            <img id="lightbox-img" src="" alt="">
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/25884375563?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar via WhatsApp">
+        WhatsApp
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
